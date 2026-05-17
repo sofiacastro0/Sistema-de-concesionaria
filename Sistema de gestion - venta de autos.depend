@@ -1,0 +1,142 @@
+# depslib dependency file v1.0
+1777918206 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\auto.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"auto.h"
+
+1777918206 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\auto.h
+
+1777925393 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\cargos.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"cargos.h"
+
+1777925370 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\cargos.h
+
+1777927314 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\clientes.c
+	<stdio.h>
+	<stdlib.h>
+	"clientes.h"
+	"persona.h"
+	"lista.h"
+	"usuario.h"
+
+1777927775 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\clientes.h
+	"persona.h"
+	"lista.h"
+	"usuario.h"
+
+1779051446 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\cola.c
+	<stdlib.h>
+	<stddef.h>
+	<stdio.h>
+	"cola.h"
+
+1777900301 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\confecionaria.c
+
+1777919537 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\domicilio.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"domicilio.h"
+
+1777919536 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\domicilio.h
+
+1777907827 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\empleados.c
+	<stdio.h>
+	<stdlib.h>
+	"empleados.h"
+
+1777906249 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\empleados.h
+
+1777919536 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\fecha.c
+	<stdio.h>
+	<stdlib.h>
+	"fecha.h"
+
+1777919536 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\fecha.h
+
+1777926176 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\interfaz.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"interfaz.h"
+	"persona.h"
+	"auto.h"
+	"domicilio.h"
+	"fecha.h"
+	"usuario.h"
+	"cargos.h"
+
+1777917351 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\interfaz.h
+	"persona.h"
+	"auto.h"
+	"domicilio.h"
+	"fecha.h"
+
+1777918206 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\persona.h
+	"domicilio.h"
+	"fecha.h"
+
+1779048532 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\lista.c
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	"lista.h"
+
+1777931478 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\main.c
+	<stdio.h>
+	<stdlib.h>
+	"interfaz.h"
+	"persona.h"
+	"auto.h"
+	"usuario.h"
+
+1779046303 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	"nodo.h"
+
+1777918206 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\persona.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"persona.h"
+	"domicilio.h"
+	"fecha.h"
+
+1779049750 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\pila.c
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	"pila.h"
+
+1777919536 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\usuario.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"usuario.h"
+
+1777919536 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\usuario.h
+
+1777907827 source:c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\ventas.c
+	<stdio.h>
+	<stdlib.h>
+	"ventas.h"
+
+1777906248 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\ventas.h
+
+1779046113 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\nodo.h
+
+1779048532 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\lista.h
+	"nodo.h"
+
+1779049741 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\pila.h
+	"nodo.h"
+
+1779051289 c:\users\sofic\onedrive\desktop\sistema de gestion - concesionaria\sistema de gestion - venta de autos\cola.h
+	"nodo.h"
+
